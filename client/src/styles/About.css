@@ -1,0 +1,31 @@
+h1, h3 {
+  color: #81bfda;
+}
+
+/* Light background tweak for Mission/Vision */
+.bg-light {
+  background-color: #f5f0cd !important;
+}
+
+/* Team card styles */
+.team-member {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); /* default shadow */
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2); /* stronger shadow on hover */
+}
+
+.team-member img {
+  border: 3px solid #81bfda;
+  transition: border-color 0.3s ease;
+}
+
+.team-member:hover img {
+  border-color: #fada7a;
+}
